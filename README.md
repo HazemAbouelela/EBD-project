@@ -88,3 +88,34 @@ const raceGoalSchema = new mongoose.Schema(
   { timestamps: true }
 );
 ```
+## 6. Run it locally
+
+> Leave this section as it is until Submission 2 (Thursday 10 December 2026,
+> 23:59). Then fill it in: we follow these steps to run your project.
+
+### Back end
+
+```bash
+cd backend
+npm install
+# create backend/.env from backend/.env.example (see the table below)
+npm start
+```
+
+The API runs on http://localhost:3000.
+
+| Variable in `.env` | What it is |
+|---|---|
+| `MONGODB_URI` | The connection string of your MongoDB Atlas database |
+| `JWT_SECRET` | Any long random text, used to sign login tokens |
+| [Any other variable] | [What it is] |
+
+### Front end
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+The app runs on [the address `npm run dev` prints, e.g. http://localhost:5173].
