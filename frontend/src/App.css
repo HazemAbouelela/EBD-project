@@ -1,0 +1,29 @@
+import { useState } from "react";
+import "./styles.css";
+
+export default function App() {
+  const [activeTab] = useState("runs");
+
+  return (
+    <div className="app-shell">
+      <header className="topbar">
+        <div className="brand-block">
+          <h1 id="project-name">PB-go</h1>
+          <p className="brand-tagline">Run Training & Race Log</p>
+        </div>
+        <div className="topbar-right">
+          <span className="runner-badge">Ready for Step 5</span>
+        </div>
+      </header>
+
+      <main className="panel">
+        <h2 className="panel-title">Frontend Foundation Ready</h2>
+        <p className="brand-tagline">
+          Vite + React is initialized with <code>id="project-name"</code> and active
+          view: <strong>{activeTab}</strong>. Next step adds registration/login, training runs,
+          and race goals.
+        </p>
+      </main>
+    </div>
+  );
+}

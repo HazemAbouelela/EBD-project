@@ -19,7 +19,7 @@ PB-go is a full-stack running log and race planner built for runners training fo
 ### 3.1 The full product
 
 - User registration, login, and profile management
-- Creating, editing, filtering, and deleting logged runs (distance, duration, pace, notes)
+- Creating, editing, and deleting logged runs (distance, duration, pace, notes)
 - Setting upcoming race targets with target distance, race date, goal time, and completion status
 - Tracking running shoes and cumulative kilometers with retirement alerts
 - Weekly and monthly training volume charts and pace trend analysis
